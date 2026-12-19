@@ -4,68 +4,245 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Jet Ski Motocross Stunt Master</title>
-    <meta name="description" content="Privacy Policy for Jet Ski Motocross Stunt Master.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #050c18;
+            --card-bg: rgba(12, 26, 48, 0.78);
+            --card-border: rgba(56, 189, 248, 0.16);
+            --accent: #00d2ff;
+            --accent-glow: rgba(0, 210, 255, 0.3);
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --text-dim: #64748b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-color);
+            background-image:
+                radial-gradient(circle at 10% 20%, rgba(0, 210, 255, 0.14) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(0, 119, 255, 0.10) 0%, transparent 40%);
+            color: var(--text-main);
+            line-height: 1.65;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--card-border);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(5, 12, 24, 0.85);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .brand img {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .brand span {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 700;
+            font-size: 1.15rem;
+            letter-spacing: -0.01em;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--accent);
+        }
+
+        main {
+            flex: 1;
+            max-width: 860px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .policy-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(16px);
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.4rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #ffffff 40%, #cbd5e1 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .last-updated {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #fff;
+            margin: 2rem 0 0.8rem;
+        }
+
+        p, li {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .badge-box {
+            background: rgba(0, 210, 255, 0.1);
+            border: 1px solid rgba(0, 210, 255, 0.25);
+            padding: 1.25rem;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+        }
+
+        .badge-box strong {
+            color: var(--accent);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid var(--card-border);
+            color: var(--text-dim);
+            font-size: 0.9rem;
+        }
+    </style>
 </head>
 <body>
+
     <header>
-        <a class="brand" href="index.html">
-            <img src="icon.png" alt="Jet Ski Motocross Stunt Master icon" width="44" height="44">
+        <a href="index.html" class="brand">
+            <img src="icon.png" alt="Jet Ski Motocross Stunt Master Logo">
             <span>Jet Ski Motocross Stunt Master</span>
         </a>
-        <nav aria-label="Primary">
+        <nav>
             <a href="index.html">Home</a>
+            <a href="privacy.html" class="active">Privacy</a>
             <a href="support.html">Support</a>
-            <a href="privacy.html" aria-current="page">Privacy</a>
-            <a href="app-ads.txt">app-ads.txt</a>
         </nav>
     </header>
 
-    <main class="page-wrap">
-        <article class="doc-card">
+    <main>
+        <article class="policy-card">
             <h1>Privacy Policy</h1>
-            <p class="updated">Effective Date: December 19, 2026 &bull; Bundle ID: com.JetSki.MotocrossStuntMaster</p>
+            <p class="last-updated">Last Updated: December 19, 2026</p>
 
-            <p>This Privacy Policy describes how <strong>Jet Ski Motocross Stunt Master</strong> (&ldquo;the Game&rdquo;) handles information when you play on iOS or Android devices. By using the Game, you agree to the practices described below.</p>
+            <p>Welcome to <strong>Jet Ski Motocross Stunt Master</strong> ("the Game", "we", "our", or "us"). We are committed to protecting your privacy and ensuring complete transparency about our data practices.</p>
 
-            <h2>1. Information We Collect</h2>
-            <p>We do not require you to create an account, sign in, or submit your name, email address, phone number, or precise GPS location to play the Game. Your game progress (unlocked jet skis, upgrades, coins, stars, sound preferences, and control settings) is stored locally on your device.</p>
-
-            <h2>2. Third-Party Advertising (Google AdMob)</h2>
-            <p>The Game uses <strong>Google Mobile Ads (AdMob)</strong> (Publisher ID: <code>pub-8941481734911155</code>) to display banner, interstitial, and optional rewarded video ads. Depending on your region, device settings, and consent choices, Google AdMob may process technical identifiers (such as device advertising identifiers, IP address, coarse location derived from IP, and ad interaction metrics) to deliver, cap, and measure ads and prevent fraud.</p>
+            <h2>1. Data Not Collected</h2>
+            <p>We respect your privacy. <strong>Jet Ski Motocross Stunt Master does not collect, store, or share any personal user data.</strong></p>
             <ul>
-                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-                <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Privacy &amp; Data Usage</a></li>
+                <li><strong>No Personal Information:</strong> We do not collect your name, email address, phone number, physical address, or location.</li>
+                <li><strong>No User Accounts:</strong> No registration, login, or user profiles are required to play the Game.</li>
+                <li><strong>No Tracking Identifiers:</strong> We do not collect, request, or access your device's Advertising Identifier (IDFA) or any identifier used for tracking.</li>
+                <li><strong>Local Device Storage:</strong> Game progress, unlocked jet skis, upgrades, coins, and high scores are saved locally on your device only and are never transmitted to external servers.</li>
             </ul>
 
-            <h2>3. App Tracking Transparency (iOS) &amp; Privacy Choices</h2>
-            <p>On iOS devices, the Game respects Apple&rsquo;s App Tracking Transparency (ATT) framework. If you decline tracking or restrict ad personalization in your device settings, ads remain non-personalized. Where required by regional privacy laws (such as GDPR/EEA/UK), the Game provides access to Google&rsquo;s User Messaging Platform (UMP) consent form from the in-game Settings menu (<strong>Privacy</strong>).</p>
+            <div class="badge-box">
+                <strong>Google AdMob Integration (Non-Personalized Ads)</strong>
+                <p style="margin: 0; color: #cbd5e1; font-size: 0.95rem;">
+                    The Game utilizes Google AdMob to display banner, interstitial, and opt-in rewarded video advertisements. Advertisements served are non-personalized and contextual. AdMob does not track you across apps and websites from other companies in this Game.
+                </p>
+            </div>
 
-            <h2>4. Children&rsquo;s Privacy (COPPA Compliance)</h2>
-            <p>The Game is intended for a general audience and does not knowingly collect personal information directly from children under 13 years of age. If you believe a child has provided personal data to us directly, please contact us so we can delete it promptly.</p>
+            <h2>2. Third-Party Service Providers</h2>
+            <p>Our game integrates trusted third-party SDKs strictly for gameplay monetization and basic platform functionality:</p>
+            <ul>
+                <li><strong>Google AdMob:</strong> For displaying contextual advertisements. For details on Google's privacy practices, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+                <li><strong>Apple App Store / iOS Services:</strong> Standard iOS operating system frameworks for game execution and native sharing features.</li>
+            </ul>
+
+            <h2>3. App Tracking Transparency (iOS)</h2>
+            <p>In accordance with Apple App Store Review Guidelines, <strong>Jet Ski Motocross Stunt Master does not track users across other companies' apps and websites</strong>. Because our game does not perform cross-app tracking or collect identifiers for tracking purposes, the AppTrackingTransparency (ATT) permission prompt is not triggered or required.</p>
+
+            <h2>4. Children's Privacy (COPPA Compliance)</h2>
+            <p>Our game is designed for a general audience and does not knowingly collect any personal information from children under the age of 13. If you have any questions regarding our practices, please contact us at <a href="mailto:ahmedmouzzamgame@gmail.com">ahmedmouzzamgame@gmail.com</a>.</p>
 
             <h2>5. Data Security</h2>
-            <p>All gameplay progress is kept locally on your device. Any network communication performed by Google Mobile Ads uses standard encrypted HTTPS connections.</p>
+            <p>Because we do not collect or store personal data or user accounts on remote servers, your personal data is not exposed to external security risks. Any ad delivery communications occur over standard encrypted HTTPS connections.</p>
 
             <h2>6. Changes to This Privacy Policy</h2>
-            <p>We may update this Privacy Policy from time to time to reflect app updates or regulatory changes. Any updates will be posted on this page with a revised effective date.</p>
+            <p>We may update this Privacy Policy from time to time. Any changes will be posted directly on this page with an updated "Last Updated" date.</p>
 
             <h2>7. Contact Us</h2>
-            <p>If you have questions or requests about this Privacy Policy, please contact us at <a href="mailto:ahmedmouzzamgame@gmail.com">ahmedmouzzamgame@gmail.com</a>.</p>
+            <p>If you have any questions or feedback regarding this Privacy Policy or the game, please contact us at:</p>
+            <p>
+                <strong>Developer Contact Email:</strong><br>
+                <a href="mailto:ahmedmouzzamgame@gmail.com">ahmedmouzzamgame@gmail.com</a>
+            </p>
         </article>
     </main>
 
     <footer>
-        <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="support.html">Support</a>
-            <a href="privacy.html">Privacy Policy</a>
-            <a href="app-ads.txt">app-ads.txt</a>
-        </div>
-        <p>&copy; 2026 Jet Ski Motocross Stunt Master. Contact: <a href="mailto:ahmedmouzzamgame@gmail.com" style="color: var(--accent); text-decoration: none;">ahmedmouzzamgame@gmail.com</a></p>
+        <p>&copy; 2026 Jet Ski Motocross Stunt Master. All rights reserved.</p>
     </footer>
+
 </body>
 </html>
